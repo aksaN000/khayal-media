@@ -7,3 +7,7 @@ Every image is a public-domain or CC0 work released by its museum (the Cleveland
 - `art/` long edge 1600 px, WebP
 - `art/sm/` long edge 640 px, WebP, for cards and grids
 - `art/xl/` long edge up to 2400 px, WebP, loaded only when a visitor zooms into a work (missing for the three works whose source is smaller than 1700 px)
+
+## Community photos
+
+`art/community/` (1600 px) and `art/community/sm/` (640 px) hold free-to-use photos (CC0 or public domain) used in sample posts: tools, studios, classes and places. Sources and licences are in `art/community/credits.json` and on the site's Image credits page.
